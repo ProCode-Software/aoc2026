@@ -1,0 +1,12 @@
+{
+    "name": "day3",
+    "module": "index.js",
+    "type": "module",
+    "private": true,
+    "scripts": {
+        "typecheck": "bun check"
+    },
+    "devDependencies": {
+        "@types/bun": "latest"
+    }
+}
