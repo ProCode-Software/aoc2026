@@ -1,0 +1,6 @@
+CompileFlags:
+    Compiler: 'zig'
+    Add: [cc, -std=c23]
+
+Completion:
+  ArgumentLists: Delimiters
